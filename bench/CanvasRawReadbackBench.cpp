@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 OpenAI
+ * Copyright 2026 skia-canvas contributors
  *
  * Use of this source code is governed by a BSD-style license that can be
  * found in the LICENSE file.
