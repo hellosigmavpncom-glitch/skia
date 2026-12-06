@@ -29,6 +29,7 @@ bench_sources = [
   "$_bench/BlurRectBench.cpp",
   "$_bench/BlurRectsBench.cpp",
   "$_bench/CanvasSaveRestoreBench.cpp",
+  "$_bench/CanvasRawReadbackBench.cpp",
   "$_bench/ChartBench.cpp",
   "$_bench/ChecksumBench.cpp",
   "$_bench/ChromeBench.cpp",
